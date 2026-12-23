@@ -1,18 +1,22 @@
 metadata:
-  last_updated: '2026-09-02'
+  last_updated: '2026-12-23'
 papers:
   1ap2DL8AAAAJ:08ZZubdj9fEC:
     citations: 0
     title: Progress of Kinetic Inductance Detectors on Calcium Fluoride for Astroparticle physics
     year: '2022'
   1ap2DL8AAAAJ:1qzjygNMrQYC:
-    citations: 150
+    citations: 226
     title: Search for Majorana neutrinos with the complete KamLAND-Zen dataset
     year: '2025'
   1ap2DL8AAAAJ:1sJd4Hv_s6UC:
-    citations: 218
+    citations: 230
     title: 'SNEWS 2.0: a next-generation supernova early warning system for multi-messenger astronomy'
     year: '2021'
+  1ap2DL8AAAAJ:1yQoGdGgb4wC:
+    citations: 0
+    title: 'arXiv: Machine Learning on Heterogeneous, Edge, and Quantum Hardware for Particle Physics (ML-HEQUPP)'
+    year: '2026'
   1ap2DL8AAAAJ:3s1wT3WcHBgC:
     citations: 30
     title: Detectability of collective neutrino oscillation signatures in the supernova explosion of a  star
@@ -30,7 +34,7 @@ papers:
     title: "In-orbit operation of a compact torsion-bar gravitational wave detector: SWIM\u03BC\u03BD"
     year: '2009'
   1ap2DL8AAAAJ:4fKUyHm3Qg0C:
-    citations: 4
+    citations: 5
     title: Prospects for neutrino astrophysics with Hyper-Kamiokande
     year: '2021'
   1ap2DL8AAAAJ:5awf1xo2G04C:
@@ -42,11 +46,11 @@ papers:
     title: Dark matter search with superconducting detector
     year: '2017'
   1ap2DL8AAAAJ:738O_yMBCRsC:
-    citations: 43
+    citations: 50
     title: Abundances of uranium and thorium elements in Earth estimated by geoneutrino spectroscopy
     year: '2022'
   1ap2DL8AAAAJ:9ZlFYXVOiuMC:
-    citations: 95
+    citations: 97
     title: KamLAND sensitivity to neutrinos from pre-supernova stars
     year: '2016'
   1ap2DL8AAAAJ:9vf0nzSNQJEC:
@@ -70,15 +74,15 @@ papers:
     title: A Search for Charged Excitation of Dark Matter with the KamLAND-Zen Detector
     year: '2021'
   1ap2DL8AAAAJ:D03iK_w7-QYC:
-    citations: 43
+    citations: 44
     title: Theoretical prediction of presupernova neutrinos and their detection
     year: '2020'
   1ap2DL8AAAAJ:D_sINldO8mEC:
-    citations: 6
+    citations: 7
     title: RFSoC-based front-end electronics for pulse detection
     year: '2024'
   1ap2DL8AAAAJ:EUQCXRtRnyEC:
-    citations: 37
+    citations: 38
     title: Supernova-scope for the direct search of supernova axions
     year: '2020'
   1ap2DL8AAAAJ:GnPB-g6toBAC:
@@ -86,7 +90,7 @@ papers:
     title: New demodulation scheme for coherent polarimeters in CMB experiments
     year: '2012'
   1ap2DL8AAAAJ:HDshCWvjkbEC:
-    citations: 71
+    citations: 73
     title: Search for double-beta decay of 136Xe to excited states of 136Ba with the KamLAND-Zen experiment
     year: '2016'
   1ap2DL8AAAAJ:HE397vMXCloC:
@@ -110,7 +114,7 @@ papers:
     title: 'Note: Innovative demodulation scheme for coherent detectors in cosmic microwave background experiments'
     year: '2012'
   1ap2DL8AAAAJ:M3ejUd6NZC8C:
-    citations: 35
+    citations: 36
     title: Search for a stochastic gravitational-wave background using a pair of torsion-bar antennas
     year: '2014'
   1ap2DL8AAAAJ:Mojj43d5GZwC:
@@ -122,35 +126,39 @@ papers:
     title: "94550, USA.** Chemical and Physical Sciences Department, Missouri Southern State University, Joplin, Missouri 64801, USA.\u2020\u2020 Deceased.\u2021\u2021 Department of Physics, Yale University \u2026"
     year: '2015'
   1ap2DL8AAAAJ:NMxIlDl6LWMC:
-    citations: 58
+    citations: 60
     title: Neutrino emissions in all flavors up to the pre-bounce of massive stars and the possibility of their detections
     year: '2017'
   1ap2DL8AAAAJ:NhqRSupF_l8C:
-    citations: 30
+    citations: 31
     title: Search for low-energy electron antineutrinos in KamLAND associated with gravitational wave events
     year: '2021'
   1ap2DL8AAAAJ:O3NaXMp0MMsC:
-    citations: 312
+    citations: 323
     title: The status of DECIGO
     year: '2017'
   1ap2DL8AAAAJ:OU6Ihb5iCvQC:
-    citations: 117
+    citations: 124
     title: Supernova model discrimination with Hyper-Kamiokande
     year: '2021'
   1ap2DL8AAAAJ:P5F9QuxV20EC:
-    citations: 467
+    citations: 498
     title: Search for the Majorana nature of neutrinos in the inverted mass ordering region with KamLAND-Zen
     year: '2023'
   1ap2DL8AAAAJ:PELIpwtuRlgC:
     citations: 0
     title: 'Hyper-Kamiokande: Neutrino Astrophysics and Status'
     year: '2025'
+  1ap2DL8AAAAJ:PR6Y55bgFSsC:
+    citations: 7
+    title: Machine Learning on Heterogeneous, Edge, and Quantum Hardware for Particle Physics
+    year: '2026'
   1ap2DL8AAAAJ:QIV2ME_5wuYC:
-    citations: 55
+    citations: 56
     title: 'Pre-supernova neutrino emissions from ONe cores in the progenitors of core-collapse supernovae: are they distinguishable from those of Fe cores?'
     year: '2015'
   1ap2DL8AAAAJ:RHpTSmoSYBkC:
-    citations: 126
+    citations: 128
     title: ' solar neutrino measurement with KamLAND'
     year: '2015'
   1ap2DL8AAAAJ:SP6oXDckpogC:
@@ -158,7 +166,7 @@ papers:
     title: The Hyper-Kamiokande Experiment--Snowmass LOI
     year: '2020'
   1ap2DL8AAAAJ:SdhP9T11ey4C:
-    citations: 0
+    citations: 1
     title: Constraints on Fermionic Dark Matter Absorption from Radiochemical Solar-Neutrino Measurements
     year: '2026'
   1ap2DL8AAAAJ:Se3iqnhoufwC:
@@ -166,7 +174,7 @@ papers:
     title: Gravitational-wave detector realized by a superconductor
     year: '2010'
   1ap2DL8AAAAJ:SeFeTyx0c_EC:
-    citations: 108
+    citations: 110
     title: "Precision Analysis of the Xe 136 Two-Neutrino \u03B2 \u03B2 Spectrum in KamLAND-Zen and Its Impact on the Quenching of Nuclear Matrix Elements"
     year: '2019'
   1ap2DL8AAAAJ:TFP_iSt0sucC:
@@ -182,11 +190,15 @@ papers:
     title: Low-energy astrophysics with KamLAND
     year: '2022'
   1ap2DL8AAAAJ:Tyk-4Ss8FVUC:
-    citations: 50
+    citations: 52
     title: Upper limit on gravitational wave backgrounds at 0.2 Hz with a torsion-bar antenna
     year: '2011'
+  1ap2DL8AAAAJ:UHK10RUVsp4C:
+    citations: 0
+    title: "The Japanese space gravitational wave antenna\u2014DECIGO"
+    year: '2006'
   1ap2DL8AAAAJ:UeHWp8X0CEIC:
-    citations: 118
+    citations: 122
     title: Torsion-bar antenna for low-frequency gravitational-wave observations
     year: '2010'
   1ap2DL8AAAAJ:UebtZRa9Y70C:
@@ -194,19 +206,19 @@ papers:
     title: A systematical veto by all monitor signals in a gravitational-wave detector
     year: '2007'
   1ap2DL8AAAAJ:UxriW0iASnsC:
-    citations: 75
+    citations: 85
     title: Limits on astrophysical antineutrinos with the KamLAND experiment
     year: '2022'
   1ap2DL8AAAAJ:VL0QpB8kHFEC:
     citations: 0
-    title: 'Beyond Half-Life Limits: Robust Operator-Level Interpretation of Multi-Isotope Neutrinoless Double-Beta Decay'
+    title: 'Beyond half-life limits: Robust operator-level interpretation of multi-isotope neutrinoless double-beta decay'
     year: '2026'
   1ap2DL8AAAAJ:VOx2b1Wkg3QC:
     citations: 1
     title: Development of Kinetic Inductance Detector on ZrO Substrate for Double-Beta Decay Search
     year: '2024'
   1ap2DL8AAAAJ:W7OEmFMy1HYC:
-    citations: 705
+    citations: 734
     title: Reactor on-off antineutrino measurement with KamLAND
     year: '2013'
   1ap2DL8AAAAJ:WA5NYHcadZ8C:
@@ -214,7 +226,7 @@ papers:
     title: Search for low-frequency gravitational waves using a superconducting magnetically-levitated torsion antenna
     year: '2010'
   1ap2DL8AAAAJ:WbkHhVStYXYC:
-    citations: 10
+    citations: 12
     title: Search for supernova neutrinos and constraint on the galactic star formation rate with the KamLAND data
     year: '2022'
   1ap2DL8AAAAJ:WqliGbK-hY8C:
@@ -222,7 +234,7 @@ papers:
     title: KamLAND-Zen
     year: '2018'
   1ap2DL8AAAAJ:XiSMed-E-HIC:
-    citations: 0
+    citations: 1
     title: Supernova Neutrino Burst Search at KamLAND
     year: '2021'
   1ap2DL8AAAAJ:XiVPGOgt02cC:
@@ -246,7 +258,7 @@ papers:
     title: A Search for Electron Antineutrinos Associated with Gravitational-wave Events GW150914 and GW151226 Using KamLAND (vol 829, L34, 2016)
     year: '2017'
   1ap2DL8AAAAJ:_Qo2XoVZTnwC:
-    citations: 23
+    citations: 25
     title: Study of electron anti-neutrinos associated with gamma-ray bursts using KamLAND
     year: '2015'
   1ap2DL8AAAAJ:a0OBvERweLwC:
@@ -254,7 +266,7 @@ papers:
     title: Pre-supernova neutrino emission from massive stars and their detection
     year: '2020'
   1ap2DL8AAAAJ:bEWYMUwI8FkC:
-    citations: 41
+    citations: 40
     title: Presupernova neutrino events relating to the final evolution of massive stars
     year: '2016'
   1ap2DL8AAAAJ:cFHS6HbyZ2cC:
@@ -262,11 +274,15 @@ papers:
     title: Pulsational pair-instability supernovae. II. Neutrino signals from pulsations and their detection by terrestrial neutrino detectors
     year: '2020'
   1ap2DL8AAAAJ:d1gkVwhDpl0C:
-    citations: 710
+    citations: 715
     title: 'Limit on Neutrinoless  Decay of  from the First Phase of KamLAND-Zen and Comparison with the Positive Claim in '
     year: '2013'
+  1ap2DL8AAAAJ:dQ2og3OwTAUC:
+    citations: 0
+    title: Neutrino Astrophysics and Geophysics with Liquid Scintillator Detectors
+    year: '2020'
   1ap2DL8AAAAJ:dTyEYWd-f8wC:
-    citations: 25
+    citations: 29
     title: Kamland-zen
     year: '2018'
   1ap2DL8AAAAJ:dfsIfKJdRG4C:
@@ -294,7 +310,7 @@ papers:
     title: Performance Evaluation of Kinetic Inductance Detector on Yttria-Stabilized Zirconia Substrates with Tuned Yttria Concentrations
     year: '2026'
   1ap2DL8AAAAJ:f2IySw72cVMC:
-    citations: 917
+    citations: 951
     title: 'The Japanese space gravitational wave antenna: DECIGO'
     year: '2011'
   1ap2DL8AAAAJ:fPk4N6BV_jEC:
@@ -317,16 +333,20 @@ papers:
     citations: 2
     title: 'Decigo: The japanese space gravitational wave antenna'
     year: '2010'
+  1ap2DL8AAAAJ:hkOj_22Ku90C:
+    citations: 0
+    title: Machine Learning on Heterogeneous, Edge, and Quantum Hardware for Particle Physics
+    year: '2026'
   1ap2DL8AAAAJ:hqOjcs7Dif8C:
     citations: 2
     title: Search for a Stochastic Gravitational-wave Background with Torsion-bar Antennas
     year: '2012'
   1ap2DL8AAAAJ:isC4tDSrTZIC:
-    citations: 1508
+    citations: 1532
     title: Search for Majorana neutrinos near the inverted mass hierarchy region with KamLAND-Zen
     year: '2016'
   1ap2DL8AAAAJ:kNdYIx-mwKoC:
-    citations: 80
+    citations: 83
     title: The Q/U imaging experiment instrument
     year: '2013'
   1ap2DL8AAAAJ:kRWSkSYxWN8C:
@@ -334,7 +354,7 @@ papers:
     title: The Japanese space gravitational wave antenna-DECIGO
     year: '2008'
   1ap2DL8AAAAJ:l7t_Zn2s7bgC:
-    citations: 19
+    citations: 20
     title: First measurement of the strange axial coupling constant using neutral-current quasielastic interactions of atmospheric neutrinos at KamLAND
     year: '2023'
   1ap2DL8AAAAJ:lSLTfruPkqcC:
@@ -342,7 +362,7 @@ papers:
     title: 'Publisher''s Note: Search for Majorana Neutrinos Near the Inverted Mass Hierarchy Region with KamLAND-Zen [Phys. Rev. Lett. 117, 082503]'
     year: '2016'
   1ap2DL8AAAAJ:nb7KW1ujOQ8C:
-    citations: 34
+    citations: 35
     title: The nylon balloon for xenon loaded liquid scintillator in KamLAND-Zen 800 neutrinoless double-beta decay search experiment
     year: '2021'
   1ap2DL8AAAAJ:ns9cj8rnVeAC:
@@ -358,7 +378,7 @@ papers:
     title: DECIGO pathfinder
     year: '2009'
   1ap2DL8AAAAJ:q3oQSFYPqjQC:
-    citations: 23
+    citations: 26
     title: Combined pre-supernova alert system with KamLAND and Super-Kamiokande
     year: '2024'
   1ap2DL8AAAAJ:rO6llkc54NcC:
@@ -366,19 +386,19 @@ papers:
     title: Neutrinos from Presupernova Stars
     year: '2019'
   1ap2DL8AAAAJ:sSrBHYA8nusC:
-    citations: 26
+    citations: 29
     title: Measurement of cosmic-ray muon spallation products in a xenon-loaded liquid scintillator with KamLAND
     year: '2023'
   1ap2DL8AAAAJ:t6usbXjVLHcC:
-    citations: 30
+    citations: 54
     title: Sensitivity of the Hyper-Kamiokande experiment to neutrino oscillation parameters using accelerator neutrinos
     year: '2026'
   1ap2DL8AAAAJ:tOudhMTPpwUC:
-    citations: 1
+    citations: 2
     title: A study of self-vetoing balloon vessel for liquid-scintillator detectors
     year: '2022'
   1ap2DL8AAAAJ:tS2w5q8j5-wC:
-    citations: 9
+    citations: 10
     title: Construction status and prospects of the Hyper-Kamiokande project
     year: '2022'
   1ap2DL8AAAAJ:tkaPQYYpVKoC:
@@ -402,12 +422,12 @@ papers:
     title: Concept of KamLAND2 DAQ system
     year: '2022'
   1ap2DL8AAAAJ:xtRiw3GOFMkC:
-    citations: 180
+    citations: 182
     title: "Publisher\u2019s Note: Search for Majorana Neutrinos Near the Inverted Mass Hierarchy Region with KamLAND-Zen [Phys. Rev. Lett. 117, 082503 (2016)]"
     year: '2016'
   1ap2DL8AAAAJ:ye4kPcJQO24C:
-    citations: 0
-    title: Search for Diffuse Supernova Neutrino Background in the Full KamLAND Dataset with Neural-Network-Based Event Classification
+    citations: 2
+    title: Search for Diffuse Supernova Neutrino Background in the Full KamLAND Dataset with Neural-network-based Event Classification
     year: '2026'
   1ap2DL8AAAAJ:zYLM7Y9cAGgC:
     citations: 144
